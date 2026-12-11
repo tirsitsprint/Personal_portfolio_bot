@@ -1,0 +1,256 @@
+{
+    "about": {
+        "name": "Tirsit Bizualem",
+        "title": "Software Engineering Student | AI Enthusiast",
+        "university": "Addis Ababa Science and Technology University",
+        "bio": "I am a Software Engineering student passionate about building software solutions and exploring emerging technologies. I enjoy learning by building projects and understanding how technology solves real-world problems.",
+        "interests": [
+            "Software Development",
+            "Artificial Intelligence and Machine Learning",
+            "Cybersecurity",
+            "Technology and Innovation"
+        ],
+        "career_goal": "To become a skilled software engineer and contribute to impactful technology solutions."
+    },
+    "skills": {
+        "Programming Languages": [
+            "Python",
+            "Java",
+            "JavaScript"
+        ],
+        "Web Development": [
+            "HTML",
+            "CSS",
+            "Django",
+            "Flask"
+        ],
+        "Other Interests": [
+            "Artificial Intelligence and Machine Learning",
+            "Cybersecurity",
+            "Networking",
+            "Object-Oriented Programming"
+        ],
+        "Tools": [
+            "Git",
+            "GitHub",
+            "VS Code"
+        ]
+    },
+    "projects": [
+        {
+            "name": "Factory Voice",
+            "description": "A mobile-first worker-protection prototype that allows workers to report workplace problems through a website or USSD, receive a private case code and PIN, and follow up without creating an account or owning a smartphone. It also includes the HEAR ME support explorer, with optional AI-assisted category suggestions, manual fallback, and a synthetic resource directory.",
+            "technologies": [
+                "Django",
+                "Django REST Framework",
+                "React",
+                "TypeScript",
+                "Vite",
+                "USSD Integration"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": "Prototype"
+        },
+        {
+            "name": "HerRise Ethiopia Website",
+            "description": "The official online home of HerRise Ethiopia, a student-led initiative that empowers girls and young women to learn, lead, connect, and create positive change.",
+            "technologies": [
+                "Web Development"
+            ],
+            "demo": "https://herrise-one.vercel.app",
+            "image": "",
+            "status": "Public Repository"
+        },
+        {
+            "name": "University General Service Monitoring and Management System",
+            "description": "A centralized digital platform designed to help the Student Union's General Service Sector monitor, inspect, document, and manage university general service activities.",
+            "technologies": [
+                "Software Development"
+            ],
+            "github": "https://github.com/tirsitsprint/General_sector",
+            "demo": "",
+            "image": "",
+            "status": "Public Repository"
+        },
+        {
+            "name": "FocusGrid",
+            "description": "A productivity web application that helps users track focused study sessions, set daily goals, manage to-do lists, and visualize their progress through a GitHub-inspired activity grid.",
+            "technologies": [
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Vite",
+                "Progressive Web App",
+                "Dexie"
+            ],
+            "github": "https://github.com/tirsitsprint/FocusGride",
+            "demo": "",
+            "image": "",
+            "status": "In Development"
+        },
+        {
+            "name": "QR Code Quiz Application",
+            "description": "A web-based quiz application that allows creators to create quizzes and share them with students through QR codes. Students scan a QR code, access a quiz, answer questions, and submit their responses.",
+            "technologies": [
+                "Web Development",
+                "QR Code Integration"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": ""
+        },
+        {
+            "name": "SpamGuard AI",
+            "description": "A machine-learning-powered web application that identifies whether a text message is spam or a legitimate message. It uses the Naive Bayes algorithm to analyze messages and estimate spam probability.",
+            "technologies": [
+                "Python",
+                "Streamlit",
+                "Scikit-learn",
+                "Naive Bayes",
+                "Machine Learning"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": ""
+        },
+        {
+            "name": "AI Image Analyzer",
+            "description": "A Python application powered by Google's Gemini Vision API. Users can upload images, generate descriptions, identify visible objects, understand scenes, and ask questions about uploaded images.",
+            "technologies": [
+                "Python",
+                "Streamlit",
+                "Google Gemini Vision API"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": ""
+        },
+        {
+            "name": "Knowledge Curator",
+            "description": "A Telegram-based knowledge management bot that discovers permitted technical articles, extracts readable content, uses Gemini to generate structured learning lessons, requests administrator approval or editing, and publishes approved lessons on a schedule.",
+            "technologies": [
+                "Python",
+                "Django",
+                "Telegram Bot API",
+                "Gemini API",
+                "SQLite"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": ""
+        },
+        {
+            "name": "Student Performance Prediction System",
+            "description": "A beginner-friendly machine learning project demonstrating how different machine learning algorithms can analyze fictional student data and make student performance predictions.",
+            "technologies": [
+                "Python",
+                "Machine Learning"
+            ],
+            "github": "",
+            "demo": "",
+            "image": "",
+            "status": ""
+        }
+    ],
+    "certificates": [
+        {
+            "title": "INSA Summer Camp  Cyber Security track",
+            "organization": "Information Network Security Administration",
+            "year": "2026",
+            "description": "Completed the INSA Summer Camp training (5th Batch), gaining knowledge and practical exposure to technology, cyber security, and digital skills. The program strengthened my technical understanding, problem-solving abilities, teamwork, and interest in exploring digital security.",
+            "id": "c8bd7b9c6889",
+            "file": "assets/certificates/certificate_d9dbe0fe84b1.jpg",
+            "image": "assets/certificates/certificate_d9dbe0fe84b1.jpg",
+            "media_type": "image"
+        },
+        {
+            "title": "Web Development, Cyber Security, Job Application Essentials,\nWorking in a Digital World",
+            "organization": "IBM SkillsBuild",
+            "year": "2024",
+            "description": "Completed IBM professional learning courses covering Web Development, Cybersecurity, Job Application Essentials, and Working in a Digital World. Gained foundational knowledge of web technologies, cybersecurity principles, digital workplace skills, and professional job application strategies. Strengthened my understanding of modern digital environments and essential technical and career-readiness skills.",
+            "id": "06050b7c038d",
+            "file": "assets/certificates/certificate_c8d01360322f.jpg",
+            "image": "assets/certificates/certificate_c8d01360322f.jpg",
+            "media_type": "image"
+        },
+        {
+            "title": "Udacity Web Development",
+            "organization": "Udacity",
+            "year": "2024",
+            "description": "Developed hands-on web development skills through Udacity, exploring how modern websites are designed and built. Gained experience with frontend technologies, improved my coding and problem-solving abilities, and built a stronger foundation for creating functional and user-friendly web applications.",
+            "id": "c76194ae4440",
+            "file": "assets/certificates/certificate_535fd41ace24.jpg",
+            "image": "assets/certificates/certificate_535fd41ace24.jpg",
+            "media_type": "image"
+        },
+        {
+            "title": "GDG Flutter track",
+            "organization": "Google developers group",
+            "year": "2025",
+            "description": "Participated in the GDG Flutter Track, gaining foundational knowledge of Flutter and Dart for building cross-platform mobile applications.",
+            "id": "478beaf30a50",
+            "file": "assets/certificates/certificate_cfe8920274c8.jpg",
+            "image": "assets/certificates/certificate_cfe8920274c8.jpg",
+            "media_type": "image"
+        },
+        {
+            "title": "Ethiopian Airlines, Boing & Think young",
+            "organization": "Ethiopian Airlines, Boing & Think young",
+            "year": "2022",
+            "description": "days and the next year we werew alumni\nCompleted a 40-day summer camp at Ethiopian Aviation University, gaining exposure to aviation, technology, and professional development. Returned the following year as an alumnus, continuing the connection with the program and its community.",
+            "id": "417790b6ea99",
+            "file": "assets/certificates/certificate_a5664a2ea8a3.jpg",
+            "image": "assets/certificates/certificate_a5664a2ea8a3.jpg",
+            "media_type": "image"
+        }
+    ],
+    "activities": [
+        {
+            "title": "Female Sector President",
+            "organization": "AASTU Student Union",
+            "description": "Providing leadership and representation for the female student sector, supporting student engagement and participation in university activities.",
+            "year": "",
+            "image": ""
+        },
+        {
+            "title": "Event Team Lead",
+            "organization": "AWS Student Community",
+            "description": "Leading event team activities and contributing to the planning and organization of AWS community events.",
+            "year": "",
+            "image": ""
+        },
+        {
+            "title": "Technology Team Lead",
+            "organization": "HerRise Ethiopia",
+            "description": "Leading technology-related activities and contributing to technology initiatives and showcase development.",
+            "year": "",
+            "image": ""
+        },
+        {
+            "title": "Summer Camp Trainer — 5th Batch",
+            "organization": "INSA Summer Camp",
+            "description": "Serving as a trainer during the fifth batch of the INSA Summer Camp.",
+            "year": "",
+            "image": ""
+        },
+        {
+            "title": "Volunteer, Event Host and Organizer",
+            "organization": "Technology and Community Events",
+            "description": "Volunteering, hosting events, organizing activities, and supporting workshops and technology-focused community programs.",
+            "year": "",
+            "image": ""
+        }
+    ],
+    "socials": {
+        "telegram": "https://t.me/Attiti21",
+        "telegram_username": "@Attiti21",
+        "linkedin": "https://www.linkedin.com/in/tirsit-bizualem-22686a425",
+        "email": "wdassedora@gmail.com"
+    }
+}
