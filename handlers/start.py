@@ -9,7 +9,6 @@ async def start_command(
     update: Update,
     context: ContextTypes.DEFAULT_TYPE
 ):
-
     welcome_message = (
         "Hello! Welcome to my personal portfolio.\n\n"
         "I'm a Software Engineering student passionate "
@@ -17,9 +16,16 @@ async def start_command(
         "Use the menu below to explore my portfolio."
     )
 
- 
-async def menu_command(update, context):
+    await update.message.reply_text(
+        welcome_message,
+        reply_markup=get_main_menu()
+    )
 
+
+async def menu_command(
+    update: Update,
+    context: ContextTypes.DEFAULT_TYPE
+):
     await update.message.reply_text(
         "Here is the portfolio menu. Select a section:",
         reply_markup=get_main_menu()
